@@ -101,7 +101,7 @@ def run(argv=None) -> int:
         pipeline.load()
     except FileNotFoundError:
         logger.error("Файл не найден: %s", args.input)
-        print(f"Ошибка: файл не найден: {args.input}")
+        print(f"Ошибка: файл не найден: {args.input}", file=sys.stderr)
         return EXIT_NO_FILE
     except (json.JSONDecodeError, ValueError) as exc:
         logger.error("Ошибка формата: %s", exc)
