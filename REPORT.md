@@ -295,8 +295,6 @@ python main.py -i data/timeseries.csv --mode stats -v
 
 ## Приложение В. История коммитов
 
-```
-
-```
+![alt text](report.PNG)
 
 *Отчёт подготовлен в рамках итогового проекта курса "Язык программирования: Python".*
