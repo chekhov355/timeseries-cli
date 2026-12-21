@@ -1,0 +1,17 @@
+# Кэши Python и инструментов
+__pycache__/
+*.py[cod]
+.venv/
+.coverage
+htmlcov/
+.pytest_cache/
+data/app.log
+data/output.json
+profile.out
+*.pyc
+
+# Настройки PyCharm
+.idea/
+
+# Служебное Windows
+Thumbs.db "
